@@ -27,7 +27,6 @@ RegisterNetEvent("snipe-backpack:client:openStore", function()
                 isServer = true,
                 event = "snipe-backpack:server:buyBag",
                 args = {
-                    price = Config.BackPacks["smallbackpack"].price,
                     item = "smallbackpack",
                 }
             }
@@ -39,7 +38,6 @@ RegisterNetEvent("snipe-backpack:client:openStore", function()
                 isServer = true,
                 event = "snipe-backpack:server:buyBag",
                 args = {
-                    price = Config.BackPacks["mediumbackpack"].price,
                     item = "mediumbackpack",
                 }
             }
@@ -51,7 +49,6 @@ RegisterNetEvent("snipe-backpack:client:openStore", function()
                 isServer = true,
                 event = "snipe-backpack:server:buyBag",
                 args = {
-                    price = Config.BackPacks["largebackpack"].price,
                     item = "largebackpack",
                 }
             }
